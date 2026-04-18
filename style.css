@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(to right, #0f3d2e, #145c3a, #1f7a4c);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+  padding-top: 40px;
+  animation: fadeIn 1s ease-in;
+}
+
+/* BUSCADOR */
+input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #39ff14;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 10px #39ff14;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #39ff14, 0 0 40px #39ff14;
+}
+
+/* TARJETA PRINCIPAL */
+.main-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #56ab2f, #a8e063);
+  color: black;
+  margin: 20px 0;
+}
+
+/* CUADROS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.box {
+  background: #1c3d2b;
+  padding: 15px;
+  border-radius: 10px;
+  color: #a8e063;
+  font-weight: bold;
+}
+
+/* ICONOS */
+i {
+  font-size: 30px;
+}
+
+#iconoClima {
+  font-size: 50px;
+  color: #39ff14;
+  text-shadow: 0 0 20px #39ff14;
+  animation: pulse 2s infinite;
+}
+
+.box i {
+  margin-right: 8px;
+  color: #39ff14;
+}
+
+/* ANIMACIONES */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* LLUVIA */
+.rain {
+  position: fixed;
+  width: 2px;
+  height: 10px;
+  background: #39ff14;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(100vh);
+  }
+}

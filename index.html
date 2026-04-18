@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>App Clima Ferxxo PRO</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="search">
+    <input type="text" id="ciudad" placeholder="Buscar ciudad">
+    <button id="buscar">Buscar</button>
+  </div>
+
+  <div class="main-card">
+    <div>
+      <h2 id="lugar">Ciudad</h2>
+      <p id="fecha">--</p>
+    </div>
+
+    <i id="iconoClima" class="fas fa-sun"></i>
+    <h1 id="temp">--°</h1>
+  </div>
+
+  <div class="cards">
+    <div class="box"><i class="fas fa-temperature-high"></i> Sensación: <span id="feels"></span></div>
+    <div class="box"><i class="fas fa-tint"></i> Humedad: <span id="humedad"></span></div>
+    <div class="box"><i class="fas fa-wind"></i> Viento: <span id="wind"></span></div>
+    <div class="box"><i class="fas fa-cloud-rain"></i> Lluvia: <span id="lluvia"></span></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
